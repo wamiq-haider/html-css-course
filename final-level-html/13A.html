@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+   <head>
+    <title>nesting practice</title>
+    <style>
+      .container{
+        display:flex;
+        flex-direction:row;
+        height:50px;
+      }
+      .minibox{
+       display:flex;
+      flex-direction:row;
+       width:100px;
+       background-color:lightpink;
+       font-size:14px;
+      justify-content:center;
+      align-items:center;
+      }
+      .otherbox{
+        width:200px;
+        background-color:lightblue;
+      }
+      .item1{
+        background-color:black;
+        color:white;
+      }
+    </style>
+   </head>
+   <body>
+    <div class="container">
+      <div class="minibox">
+        <div class="item1">item1</div>
+      </div>
+      <div class="otherbox">
+      </div>
+    </div>
+   </body>
+</html>

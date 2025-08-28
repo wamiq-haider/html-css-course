@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pure CSS Modal with Transition</title>
+  <style>
+    body {
+      font-family: Arial;
+      height: 3000px;
+    }
+
+    .sideRight {
+      background-color: green;
+      width: 100px;
+      color: white;
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      right: 0;
+    }
+
+    /* Hide checkbox */
+    #modalToggle {
+      display: none;
+    }
+
+    .overlay {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      right: 0;
+      left: 0;
+      background-color: rgba(0, 0, 0, 0.8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      /* transition setup */
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease;
+    }
+
+    /* When checkbox is checked, fade it in */
+    #modalToggle:checked ~ .overlay {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .Modal {
+      height: 180px;
+      width: 550px;
+      background-color: white;
+      border-radius: 6px;
+      transform: translateY(-20px);
+      transition: transform 0.3s ease;
+    }
+
+    #modalToggle:checked ~ .overlay .Modal {
+      transform: translateY(0); /* slide into place */
+    }
+
+    .title {
+      font-weight: bold;
+      font-size: 40px;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      justify-content: space-around;
+      row-gap: 15px;
+      margin-left: 20px;
+      margin-top: 30px;
+    }
+
+    .show-button {
+      margin: 20px;
+      cursor: pointer;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 4px;
+    }
+
+    .close-button {
+      margin-top: 10px;
+      cursor: pointer;
+      color: blue;
+      text-decoration: underline;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sideRight">right-sidebar</div>
+
+  <!-- Hidden checkbox for toggle -->
+  <input type="checkbox" id="modalToggle">
+
+  <!-- Show Modal Label -->
+  <label for="modalToggle" class="show-button">Show Modal</label>
+
+  <!-- Modal Overlay -->
+  <div class="overlay">
+    <div class="Modal">
+      <div class="container">
+        <div class="title">Modal Title</div>
+        <div>This is a modal</div>
+        <!-- Close Modal -->
+        <label for="modalToggle" class="close-button">Close</label>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

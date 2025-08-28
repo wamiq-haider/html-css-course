@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>positional prac</title>
+    <style>
+      div{
+        font-family:Arial;
+        font-size:20px;
+      }
+      body{
+        height:3000px;
+      }
+      .sideRight{
+        background-color:green;
+        width:100px;
+        color:white;
+        position:fixed;
+        top:0;
+        bottom:0;
+        right:0;
+      }
+      .overlay{
+        background-color:rgba(0, 0, 0, 0.8);
+        position:fixed;
+        top:0;
+        bottom:0;
+        right:0;
+        left:0;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        
+      }
+      .Modal{
+        height:180px;
+        width:550px;
+        background-color:white;
+        border-radius:6px;
+      }
+      .title{
+        font-weight:bold;
+        font-size:40px;
+      }
+      .container{
+        display:flex;
+        flex-direction:column;
+        align-items:start;
+        justify-content:space-around;
+        row-gap:15px;
+        margin-left:20px;
+        margin-top:30px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sideRight">right-sidebar</div>
+    <div class="overlay">
+      <div class="Modal">
+        <div class="container"> 
+          <div class="title">Modal Title</div>
+        <div>This is a modal</div>
+        <button>Close</button>
+        </div>
+      </div>
+    </div>
+    
+  </body>
+</html>

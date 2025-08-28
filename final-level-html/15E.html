@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>absl practice</title>
+    <style>
+      body{
+        font-family:arial;
+      }
+      .clothes{
+        display:flex;
+        position:relative;
+        width:300px;
+      }
+      .shirt{
+        height:300px;
+        width:300px;
+        object-fit:cover;
+      }
+      .sale{
+        background-color:black;
+        color:white;
+        position:absolute;
+        right:0;
+        top:10px;
+        font-size:12px;
+        padding:5px 8px 5px 8px;
+      }
+      .add-pop{
+        display:flex;
+        flex-direction:row;
+        align-items:center;
+        justify-content:center;
+        position:absolute;
+        height:75px;
+        width:300px;
+        opacity:0.6;
+        bottom:0;
+        background-color:white;
+      }
+      .button{
+        font-size:12px;
+        background-color:white;
+        border: 1px solid black;
+        height:30px;
+        width: 90px;
+        position: absolute;
+        left:105px;
+        bottom:25px;
+
+      }
+    </style>
+  </head>
+  <body>
+    <div class="clothes">
+      <img class="shirt" src="images/shirt.jpg">
+      <div class="sale">
+        20% OFF
+      </div>
+      <div class="add-pop">
+        </div>
+        <button class="button">
+          Add to Cart
+        </button>
+    </div>
+  </body>
+</html>

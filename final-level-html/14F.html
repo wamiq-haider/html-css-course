@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>positional prac F</title>
+    <style>
+      .sidebar1{
+        position:fixed;
+        left:0;
+        top:0;
+        bottom:0;
+        background-color: rgb(33, 33, 33);
+        width:60px;
+        padding-top:10px;
+      }
+      .sidebar2{
+         background-color: rgb(55, 55, 55);
+         position:fixed;
+        left:60px;
+        top:0;
+        bottom:0;
+        width:120px;
+      }
+      .picDetails{
+        height:40px;
+        border-radius:20px;
+      }
+      .pic-container{
+        display:flex;
+        direction:column;
+        height:50px;
+        justify-content:center;
+        align-items:center;
+        margin-top:-3px;
+      }
+      .infoContainer{
+        display:flex;
+        flex-direction:column;
+        font-family:Arial;
+        align-items:start;
+        margin-top:12px;
+        margin-left:10px;
+        color: rgb(150, 150, 150);
+        font-size:11px;
+      }
+      .titlebar{
+        color:white;
+        font-size:11px;
+        font-weight:bold;
+        display:flex;
+        flex-direction:row;
+        align-items:center;
+        justify-content:space-between;
+        column-gap:60px;
+      }
+      .button{
+         color: rgb(150, 150, 150);
+         font-size:20px;
+         font-weight:lighter;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="sidebar1"> 
+      <div class="pic-container">
+        <img class="picDetails" src="images/kirei.jpg">
+      </div>
+       <div class="pic-container">
+         <img class="picDetails"  src="images/dog.avif">
+      </div>
+       <div class="pic-container">
+        <img class="picDetails" src="images/IMG_4435.JPG">
+      </div>
+    </div>
+    <div class="sidebar2">
+      <div class="infoContainer">
+        <div class="titlebar">INFO <div class="button">+</div>
+      </div>
+      </div>
+       <div class="infoContainer">
+         #new-videos
+      </div>
+       <div class="infoContainer">
+         #updates
+      </div>
+       <div class="infoContainer">
+         #faq
+      </div>
+      </div>
+  </body>
+</html>
